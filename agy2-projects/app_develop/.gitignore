@@ -1,0 +1,39 @@
+# 환경변수 및 민감 정보 (절대 커밋 금지)
+.env
+.env.local
+.env.*.local
+
+# 데이터베이스 파일
+*.db
+*.sqlite
+
+# Python 캐시 및 가상환경
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Node.js 의존성
+node_modules/
+frontend/node_modules/
+
+# 빌드 결과물
+frontend/dist/
+frontend/build/
+
+# 로그 파일
+logs/
+*.log
+
+# 로컬 PDF 저장소
+backend/storage/
+
+# macOS 시스템 파일
+.DS_Store
+
+# Windows 시스템 파일
+Thumbs.db
