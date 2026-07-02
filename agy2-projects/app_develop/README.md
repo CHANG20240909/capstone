@@ -147,3 +147,17 @@ patient-information-agent/
 │   └── vite.config.ts         # Vite build and localhost proxy setup
 └── knowledge_base/            # Static side-effect files
 ```
+
+---
+
+## 6. Kaggle Capstone Key Concepts Mapping
+
+| Key Concept | Demonstration Location | Description |
+|---|---|---|
+| **Agent / Multi-agent system (ADK)** | **Code**: `skills-projects/shopping-assistant/app/agent.py` | Implements Google's Agent Development Kit (ADK) `Agent` and `App` classes. |
+| **MCP Server** | **Code**: `skills-projects/antigravity-skills/gemini-cli-skills/always-verify-gcp/SKILL.md` | Integrates and calls the Developer Knowledge MCP Server (`search_documents`) to verify CLI commands. |
+| **Antigravity** | **Video** | The pair-programming developer assistant (Antigravity) that guided the design, code creation, testing, and security hardening of the project. |
+| **Security features** | **Code & Video**: `backend/app/core/encryption.py` | Code: AES-128 Fernet encryption for PII, role verification, and regex-based safety filters. Video shows statistics censoring in action. |
+| **Deployability** | **Video** | Video shows the local React frontend (Port 5173) and FastAPI backend (Port 8000) running dynamically and responding in real-time. |
+| **Agent skills (Agents CLI)** | **Code**: `skills-projects/shopping-assistant/agents-cli-manifest.yaml` | Declares agent metadata configurations and directory specifications utilizing the Agents CLI (`acli`). |
+
